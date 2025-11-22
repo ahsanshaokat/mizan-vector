@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mizan-vector"
+version = "0.2.5"
+description = "Scale-aware embedding & vector search framework using Mizan similarity."
+authors = [{name = "Ahsan Shaokat"}]
+license = {text = "MIT"}
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy",
+    "psycopg2-binary"
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "torch", "torchvision", "sentence-transformers"]
